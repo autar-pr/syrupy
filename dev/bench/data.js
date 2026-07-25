@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1784940639169,
+  "lastUpdate": 1785005354513,
   "repoUrl": "https://github.com/syrupy-project/syrupy",
   "entries": {
     "Benchmark": [
@@ -16470,6 +16470,51 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.32285202291792536",
             "extra": "mean: 906.7386139999996 msec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "653a9d43c57ffa2f448656a93697795e4f8450a4",
+          "message": "chore(deps): update dependency hypothesis to v6.160.0 (#1176)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-07-25T14:48:18-04:00",
+          "tree_id": "c1901ba294d3491cc9e934036fdfd508e64eb41f",
+          "url": "https://github.com/syrupy-project/syrupy/commit/653a9d43c57ffa2f448656a93697795e4f8450a4"
+        },
+        "date": 1785005353259,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_1000x.py::test_1000x_reads",
+            "value": 0.8484688869853023,
+            "unit": "iter/sec",
+            "range": "stddev: 0.08047249553991412",
+            "extra": "mean: 1.1785935999999992 sec\nrounds: 5"
+          },
+          {
+            "name": "benchmarks/test_1000x.py::test_1000x_writes",
+            "value": 0.7237793538460847,
+            "unit": "iter/sec",
+            "range": "stddev: 0.2403216903061086",
+            "extra": "mean: 1.3816365369999972 sec\nrounds: 5"
+          },
+          {
+            "name": "benchmarks/test_standard.py::test_standard",
+            "value": 0.7463111363007392,
+            "unit": "iter/sec",
+            "range": "stddev: 0.34433698288078685",
+            "extra": "mean: 1.3399237279999965 sec\nrounds: 5"
           }
         ]
       }
