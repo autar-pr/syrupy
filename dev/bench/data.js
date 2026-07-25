@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1784892032791,
+  "lastUpdate": 1784938599793,
   "repoUrl": "https://github.com/syrupy-project/syrupy",
   "entries": {
     "Benchmark": [
@@ -16380,6 +16380,51 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.4393708639815171",
             "extra": "mean: 1.2154531559999895 sec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "deccb4118e0d26ad7aeddca98efcf61b77abeaa6",
+          "message": "chore(deps): update astral-sh/setup-uv action to v9 (#1174)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-07-24T20:15:49-04:00",
+          "tree_id": "f456fddc4f92ae1bffa6bdce95fb9de83bb572f6",
+          "url": "https://github.com/syrupy-project/syrupy/commit/deccb4118e0d26ad7aeddca98efcf61b77abeaa6"
+        },
+        "date": 1784938597390,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_1000x.py::test_1000x_reads",
+            "value": 1.2940870330702527,
+            "unit": "iter/sec",
+            "range": "stddev: 0.07146474613161947",
+            "extra": "mean: 772.7455529999986 msec\nrounds: 5"
+          },
+          {
+            "name": "benchmarks/test_1000x.py::test_1000x_writes",
+            "value": 1.0481809153954083,
+            "unit": "iter/sec",
+            "range": "stddev: 0.22749646239995455",
+            "extra": "mean: 954.0337792000031 msec\nrounds: 5"
+          },
+          {
+            "name": "benchmarks/test_standard.py::test_standard",
+            "value": 1.077942143159912,
+            "unit": "iter/sec",
+            "range": "stddev: 0.33696174962546027",
+            "extra": "mean: 927.6935745999964 msec\nrounds: 5"
           }
         ]
       }
