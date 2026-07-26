@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1785005354513,
+  "lastUpdate": 1785075559446,
   "repoUrl": "https://github.com/syrupy-project/syrupy",
   "entries": {
     "Benchmark": [
@@ -16515,6 +16515,51 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.34433698288078685",
             "extra": "mean: 1.3399237279999965 sec\nrounds: 5"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "2022112761@stu.hit.edu.cn",
+            "name": "Yang Fan",
+            "username": "yangfan-yf-yf"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "47867f806575a9207e47dd1589f5219f76b79b19",
+          "message": "feat: support in-memory snapshot diff data (#1175)\n\n* feat: support in-memory snapshot diff data\n\n---------\n\nCo-authored-by: yangfan-yf-yf <yangfan-yf-yf@users.noreply.github.com>",
+          "timestamp": "2026-07-26T10:18:28-04:00",
+          "tree_id": "1aa5f96f9a34a0d45e8de5b6d15464db885f9830",
+          "url": "https://github.com/syrupy-project/syrupy/commit/47867f806575a9207e47dd1589f5219f76b79b19"
+        },
+        "date": 1785075558694,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_1000x.py::test_1000x_reads",
+            "value": 0.9049889607347005,
+            "unit": "iter/sec",
+            "range": "stddev: 0.061397663694553226",
+            "extra": "mean: 1.1049858543999989 sec\nrounds: 5"
+          },
+          {
+            "name": "benchmarks/test_1000x.py::test_1000x_writes",
+            "value": 0.777557396205529,
+            "unit": "iter/sec",
+            "range": "stddev: 0.20123774259257168",
+            "extra": "mean: 1.2860786931999981 sec\nrounds: 5"
+          },
+          {
+            "name": "benchmarks/test_standard.py::test_standard",
+            "value": 0.8044689303255667,
+            "unit": "iter/sec",
+            "range": "stddev: 0.285909808655463",
+            "extra": "mean: 1.2430560862000006 sec\nrounds: 5"
           }
         ]
       }
